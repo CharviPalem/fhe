@@ -1,0 +1,1001 @@
+patient_id,age,blood_pressure,cholesterol,glucose,diagnosis
+101,63,159,161,128,Diabetes
+102,76,128,167,110,Heart Disease
+103,53,130,164,137,Diabetes
+104,39,114,176,137,Normal
+105,67,127,221,77,Normal
+106,32,137,209,71,Hypertension
+107,45,151,242,110,Normal
+108,63,131,202,124,Diabetes
+109,43,130,157,85,Heart Disease
+110,47,115,228,131,Hypertension
+111,35,110,176,117,Heart Disease
+112,35,114,199,99,Diabetes
+113,48,150,242,81,Normal
+114,77,121,173,104,Hypertension
+115,60,135,209,80,Diabetes
+116,64,155,271,133,Hypertension
+117,48,143,195,119,Hypertension
+118,27,158,164,90,Normal
+119,46,123,166,138,Diabetes
+120,77,135,275,117,Heart Disease
+121,26,154,233,89,Hypertension
+122,48,136,158,136,Hypertension
+123,68,118,212,113,Heart Disease
+124,54,135,266,102,Diabetes
+125,62,156,279,130,Hypertension
+126,26,131,237,78,Hypertension
+127,45,156,221,137,Hypertension
+128,57,139,213,104,Diabetes
+129,36,152,221,134,Diabetes
+130,46,157,170,77,Heart Disease
+131,68,126,167,114,Diabetes
+132,49,135,213,116,Diabetes
+133,73,145,231,109,Normal
+134,51,110,259,123,Heart Disease
+135,66,117,244,115,Hypertension
+136,52,158,181,116,Diabetes
+137,40,144,160,84,Hypertension
+138,39,124,194,88,Hypertension
+139,71,156,182,95,Normal
+140,75,131,251,121,Diabetes
+141,68,123,160,91,Heart Disease
+142,79,135,237,90,Diabetes
+143,76,137,190,120,Hypertension
+144,27,132,225,107,Heart Disease
+145,61,123,270,89,Diabetes
+146,75,133,195,98,Hypertension
+147,31,111,229,120,Hypertension
+148,45,154,203,73,Normal
+149,33,135,235,124,Normal
+150,63,123,241,97,Normal
+151,42,116,246,73,Hypertension
+152,28,112,151,91,Diabetes
+153,49,156,182,114,Normal
+154,38,132,226,136,Diabetes
+155,74,155,265,135,Normal
+156,33,152,252,103,Heart Disease
+157,50,156,252,124,Heart Disease
+158,77,154,239,70,Normal
+159,26,127,271,107,Hypertension
+160,44,147,255,75,Normal
+161,52,144,268,94,Normal
+162,71,124,198,86,Hypertension
+163,31,134,253,130,Heart Disease
+164,68,146,210,81,Diabetes
+165,32,137,272,75,Normal
+166,71,119,158,96,Hypertension
+167,59,148,155,77,Normal
+168,38,126,222,134,Hypertension
+169,41,148,252,126,Diabetes
+170,60,131,190,109,Diabetes
+171,74,135,263,83,Heart Disease
+172,64,153,157,104,Hypertension
+173,28,134,221,117,Hypertension
+174,26,126,241,125,Heart Disease
+175,30,122,211,118,Heart Disease
+176,78,129,233,82,Hypertension
+177,66,134,211,130,Heart Disease
+178,28,113,260,118,Diabetes
+179,78,119,276,115,Normal
+180,53,112,156,131,Diabetes
+181,42,150,233,77,Heart Disease
+182,50,154,207,112,Hypertension
+183,68,127,171,89,Hypertension
+184,58,156,276,108,Diabetes
+185,34,145,152,118,Hypertension
+186,60,156,276,133,Heart Disease
+187,38,131,190,131,Diabetes
+188,55,143,255,123,Hypertension
+189,72,156,163,78,Normal
+190,39,117,161,106,Normal
+191,32,149,236,118,Heart Disease
+192,38,158,161,110,Hypertension
+193,47,153,174,86,Heart Disease
+194,64,128,194,90,Diabetes
+195,45,151,271,120,Normal
+196,40,150,204,128,Diabetes
+197,69,146,249,108,Hypertension
+198,42,115,268,124,Heart Disease
+199,71,135,202,110,Heart Disease
+200,77,143,181,108,Heart Disease
+201,48,154,200,82,Diabetes
+202,50,115,193,133,Normal
+203,49,146,231,80,Diabetes
+204,69,142,186,88,Diabetes
+205,65,131,245,80,Hypertension
+206,53,130,205,115,Hypertension
+207,39,115,254,114,Hypertension
+208,69,115,208,70,Normal
+209,25,157,184,109,Normal
+210,49,113,242,88,Hypertension
+211,31,139,246,130,Hypertension
+212,33,120,225,81,Normal
+213,48,139,198,130,Heart Disease
+214,25,140,243,102,Normal
+215,68,133,173,114,Normal
+216,32,118,186,138,Normal
+217,48,112,153,77,Hypertension
+218,35,140,257,94,Heart Disease
+219,75,149,275,115,Normal
+220,41,146,169,99,Hypertension
+221,32,145,199,116,Diabetes
+222,59,133,245,118,Diabetes
+223,59,140,254,116,Normal
+224,57,115,266,87,Diabetes
+225,29,111,247,135,Heart Disease
+226,66,129,215,137,Diabetes
+227,63,137,228,102,Diabetes
+228,65,120,155,105,Heart Disease
+229,52,113,188,88,Normal
+230,31,124,264,97,Normal
+231,33,115,274,109,Heart Disease
+232,32,158,161,84,Heart Disease
+233,36,139,167,110,Heart Disease
+234,58,147,189,108,Diabetes
+235,57,111,170,71,Heart Disease
+236,72,124,248,132,Hypertension
+237,79,120,175,98,Diabetes
+238,47,117,157,135,Normal
+239,48,135,249,120,Normal
+240,61,154,236,79,Normal
+241,59,153,191,83,Diabetes
+242,68,114,163,120,Hypertension
+243,64,115,227,108,Heart Disease
+244,46,135,151,97,Heart Disease
+245,51,113,268,72,Normal
+246,59,128,186,139,Normal
+247,25,129,218,96,Diabetes
+248,59,142,190,71,Hypertension
+249,61,129,211,107,Heart Disease
+250,71,158,209,72,Diabetes
+251,38,121,274,85,Heart Disease
+252,27,156,260,109,Normal
+253,25,110,163,71,Heart Disease
+254,29,135,233,110,Hypertension
+255,50,123,279,81,Hypertension
+256,79,147,219,104,Normal
+257,38,146,272,134,Hypertension
+258,63,120,238,124,Hypertension
+259,51,145,177,114,Diabetes
+260,33,122,215,131,Heart Disease
+261,39,152,154,118,Normal
+262,39,112,194,94,Normal
+263,50,142,196,92,Normal
+264,66,115,180,93,Normal
+265,37,159,159,107,Normal
+266,75,119,267,97,Hypertension
+267,56,114,163,90,Diabetes
+268,63,132,229,123,Normal
+269,73,119,242,87,Diabetes
+270,76,153,159,105,Diabetes
+271,56,111,225,114,Hypertension
+272,28,122,243,122,Normal
+273,54,149,254,99,Hypertension
+274,61,111,150,129,Normal
+275,47,129,169,101,Hypertension
+276,63,110,157,136,Diabetes
+277,69,146,150,136,Normal
+278,39,118,206,97,Heart Disease
+279,67,126,213,113,Diabetes
+280,53,118,267,110,Heart Disease
+281,60,120,177,132,Diabetes
+282,37,124,270,92,Hypertension
+283,56,133,256,117,Normal
+284,31,147,198,101,Diabetes
+285,75,144,269,126,Hypertension
+286,46,139,193,102,Normal
+287,52,140,205,93,Normal
+288,26,158,260,108,Diabetes
+289,66,114,257,103,Normal
+290,69,153,263,125,Diabetes
+291,77,159,227,97,Normal
+292,30,123,279,106,Heart Disease
+293,52,120,186,76,Hypertension
+294,52,118,169,137,Heart Disease
+295,68,143,175,106,Diabetes
+296,68,121,178,125,Heart Disease
+297,44,144,150,134,Diabetes
+298,54,144,268,134,Normal
+299,35,110,184,116,Normal
+300,79,149,208,89,Diabetes
+301,52,131,218,88,Heart Disease
+302,49,138,161,98,Normal
+303,63,117,169,129,Hypertension
+304,57,120,192,87,Normal
+305,25,150,275,104,Hypertension
+306,51,146,199,112,Heart Disease
+307,76,123,178,80,Hypertension
+308,37,139,188,118,Hypertension
+309,65,144,187,107,Hypertension
+310,27,130,233,133,Hypertension
+311,63,146,277,138,Normal
+312,30,114,275,77,Hypertension
+313,32,128,194,103,Normal
+314,51,123,201,117,Hypertension
+315,33,135,229,125,Diabetes
+316,61,113,273,134,Heart Disease
+317,57,134,268,100,Hypertension
+318,75,154,157,73,Diabetes
+319,66,151,234,119,Hypertension
+320,68,134,278,138,Hypertension
+321,48,127,157,99,Hypertension
+322,39,149,245,128,Diabetes
+323,78,117,251,136,Heart Disease
+324,56,148,154,114,Diabetes
+325,56,149,235,73,Heart Disease
+326,48,123,183,95,Hypertension
+327,65,141,204,96,Normal
+328,76,147,268,115,Hypertension
+329,73,142,263,133,Heart Disease
+330,73,132,175,120,Diabetes
+331,76,124,196,119,Hypertension
+332,36,142,262,75,Diabetes
+333,63,134,225,128,Diabetes
+334,26,126,221,84,Diabetes
+335,27,142,238,99,Hypertension
+336,73,156,195,111,Diabetes
+337,61,111,182,106,Diabetes
+338,73,123,150,111,Hypertension
+339,41,149,180,104,Diabetes
+340,73,149,202,75,Hypertension
+341,26,148,197,137,Heart Disease
+342,26,115,218,87,Heart Disease
+343,52,115,254,98,Heart Disease
+344,78,112,239,128,Diabetes
+345,47,116,212,116,Normal
+346,61,117,222,86,Normal
+347,56,151,238,91,Diabetes
+348,57,124,162,137,Normal
+349,25,156,222,138,Hypertension
+350,43,138,226,106,Normal
+351,26,142,217,118,Diabetes
+352,77,139,247,82,Diabetes
+353,68,148,274,103,Hypertension
+354,50,136,251,122,Heart Disease
+355,56,145,251,120,Diabetes
+356,30,138,168,72,Hypertension
+357,56,147,231,111,Normal
+358,79,142,172,101,Normal
+359,28,146,232,120,Hypertension
+360,79,136,258,115,Hypertension
+361,35,142,224,90,Diabetes
+362,41,113,278,113,Normal
+363,62,131,237,80,Hypertension
+364,48,111,203,137,Normal
+365,29,119,238,70,Hypertension
+366,76,114,214,132,Normal
+367,58,119,225,93,Heart Disease
+368,30,142,209,82,Diabetes
+369,46,147,242,80,Normal
+370,35,122,198,120,Heart Disease
+371,72,140,184,86,Normal
+372,40,156,251,93,Normal
+373,57,145,160,88,Heart Disease
+374,33,154,248,106,Normal
+375,30,133,259,77,Normal
+376,40,124,223,97,Diabetes
+377,53,138,158,74,Heart Disease
+378,27,117,152,86,Heart Disease
+379,44,114,234,105,Hypertension
+380,60,138,175,88,Normal
+381,43,156,221,133,Diabetes
+382,50,113,197,80,Normal
+383,27,121,266,123,Normal
+384,43,154,161,114,Hypertension
+385,44,111,197,116,Normal
+386,56,136,186,81,Diabetes
+387,31,140,193,90,Diabetes
+388,76,145,164,80,Hypertension
+389,65,145,192,74,Normal
+390,57,135,236,125,Diabetes
+391,64,152,219,89,Normal
+392,63,136,195,110,Normal
+393,42,114,257,115,Normal
+394,64,129,272,81,Hypertension
+395,25,120,170,139,Normal
+396,35,119,256,86,Diabetes
+397,52,149,229,88,Normal
+398,49,147,196,95,Diabetes
+399,74,115,266,117,Normal
+400,47,117,273,121,Diabetes
+401,55,132,174,139,Diabetes
+402,54,156,185,124,Normal
+403,66,135,200,102,Normal
+404,59,155,164,131,Diabetes
+405,31,152,217,92,Heart Disease
+406,40,121,170,84,Hypertension
+407,50,135,168,96,Heart Disease
+408,72,122,183,133,Heart Disease
+409,76,149,227,120,Normal
+410,73,127,274,122,Hypertension
+411,26,134,266,120,Heart Disease
+412,25,142,201,116,Normal
+413,72,156,176,73,Heart Disease
+414,36,149,184,76,Heart Disease
+415,29,152,255,104,Normal
+416,61,121,151,117,Normal
+417,56,153,226,114,Normal
+418,79,145,239,88,Hypertension
+419,33,157,238,132,Heart Disease
+420,65,113,243,107,Normal
+421,59,114,156,136,Diabetes
+422,43,146,244,128,Heart Disease
+423,72,117,257,138,Diabetes
+424,40,151,223,82,Hypertension
+425,27,158,188,116,Normal
+426,44,137,220,130,Diabetes
+427,48,140,205,100,Hypertension
+428,78,118,191,91,Normal
+429,57,138,185,112,Diabetes
+430,48,123,233,136,Diabetes
+431,76,149,267,123,Hypertension
+432,35,150,156,79,Normal
+433,73,131,203,111,Normal
+434,32,120,278,133,Diabetes
+435,60,132,269,90,Diabetes
+436,62,110,255,135,Diabetes
+437,64,155,196,110,Normal
+438,44,146,272,93,Hypertension
+439,59,130,268,104,Hypertension
+440,72,135,267,125,Normal
+441,49,155,170,99,Heart Disease
+442,59,145,175,126,Hypertension
+443,49,132,158,116,Diabetes
+444,53,110,164,104,Heart Disease
+445,42,149,159,88,Heart Disease
+446,70,124,271,77,Hypertension
+447,42,130,270,95,Heart Disease
+448,26,156,274,99,Heart Disease
+449,78,118,221,76,Hypertension
+450,59,118,198,136,Hypertension
+451,40,119,240,134,Heart Disease
+452,65,135,186,105,Diabetes
+453,60,150,217,94,Normal
+454,57,144,199,106,Heart Disease
+455,28,134,168,70,Heart Disease
+456,57,135,249,84,Diabetes
+457,38,120,209,106,Heart Disease
+458,45,147,238,82,Heart Disease
+459,72,111,218,77,Normal
+460,44,116,198,74,Normal
+461,32,127,257,129,Normal
+462,31,136,268,70,Hypertension
+463,27,143,186,105,Hypertension
+464,41,136,160,104,Normal
+465,57,126,227,135,Normal
+466,72,152,226,132,Hypertension
+467,36,153,151,92,Diabetes
+468,75,133,213,78,Heart Disease
+469,46,134,184,103,Heart Disease
+470,79,116,156,115,Normal
+471,46,115,234,73,Diabetes
+472,70,133,216,99,Hypertension
+473,54,142,191,72,Normal
+474,62,158,267,83,Diabetes
+475,62,138,274,129,Diabetes
+476,69,152,173,114,Diabetes
+477,75,131,195,103,Hypertension
+478,78,135,168,114,Hypertension
+479,32,137,217,130,Heart Disease
+480,51,159,251,85,Heart Disease
+481,51,130,191,135,Diabetes
+482,58,158,181,109,Diabetes
+483,45,116,258,86,Hypertension
+484,54,126,185,103,Heart Disease
+485,57,129,246,85,Diabetes
+486,52,150,222,129,Heart Disease
+487,71,158,246,135,Heart Disease
+488,57,129,272,135,Diabetes
+489,29,131,219,82,Hypertension
+490,72,137,162,125,Diabetes
+491,43,149,198,100,Diabetes
+492,28,158,209,103,Heart Disease
+493,59,116,279,108,Diabetes
+494,73,110,154,136,Hypertension
+495,41,141,176,77,Diabetes
+496,68,122,157,124,Hypertension
+497,52,139,199,96,Hypertension
+498,54,132,216,122,Heart Disease
+499,53,128,193,108,Normal
+500,70,141,274,134,Normal
+501,77,139,207,86,Heart Disease
+502,30,138,152,99,Diabetes
+503,59,158,235,122,Heart Disease
+504,65,154,219,82,Hypertension
+505,61,138,279,90,Normal
+506,48,139,151,88,Heart Disease
+507,53,125,251,122,Diabetes
+508,73,149,184,88,Heart Disease
+509,70,128,247,126,Normal
+510,77,127,179,94,Heart Disease
+511,55,110,265,100,Heart Disease
+512,59,123,157,124,Normal
+513,57,156,193,92,Hypertension
+514,76,159,185,101,Hypertension
+515,45,111,226,131,Normal
+516,56,137,180,79,Heart Disease
+517,47,158,196,123,Normal
+518,57,159,204,121,Hypertension
+519,27,139,255,89,Diabetes
+520,42,147,270,101,Heart Disease
+521,49,113,204,83,Hypertension
+522,66,110,161,119,Heart Disease
+523,55,117,152,97,Normal
+524,78,138,179,122,Diabetes
+525,27,148,172,93,Normal
+526,64,112,241,91,Diabetes
+527,70,141,264,99,Heart Disease
+528,48,119,253,132,Heart Disease
+529,74,119,267,73,Normal
+530,56,128,154,128,Diabetes
+531,71,155,253,77,Diabetes
+532,46,143,257,81,Heart Disease
+533,47,142,214,100,Normal
+534,26,132,270,103,Diabetes
+535,51,137,179,118,Heart Disease
+536,66,141,233,126,Hypertension
+537,26,159,181,95,Normal
+538,50,116,165,87,Hypertension
+539,41,138,187,107,Normal
+540,64,117,185,119,Heart Disease
+541,57,110,263,77,Diabetes
+542,33,112,215,110,Diabetes
+543,67,133,254,75,Diabetes
+544,78,132,234,138,Normal
+545,72,117,151,113,Heart Disease
+546,63,156,224,133,Hypertension
+547,53,146,216,98,Heart Disease
+548,66,112,204,97,Hypertension
+549,79,142,155,80,Normal
+550,50,137,235,134,Normal
+551,59,156,209,88,Hypertension
+552,74,117,250,78,Hypertension
+553,49,143,161,96,Hypertension
+554,48,144,198,103,Heart Disease
+555,37,141,191,113,Hypertension
+556,31,133,231,137,Normal
+557,60,123,184,84,Normal
+558,69,141,216,120,Diabetes
+559,44,155,229,82,Hypertension
+560,25,152,156,118,Heart Disease
+561,32,125,163,139,Heart Disease
+562,70,113,222,125,Heart Disease
+563,40,146,215,120,Diabetes
+564,38,130,240,106,Normal
+565,36,123,279,86,Heart Disease
+566,75,140,169,127,Normal
+567,47,157,159,98,Diabetes
+568,39,127,174,102,Hypertension
+569,52,116,174,129,Hypertension
+570,58,119,203,124,Hypertension
+571,26,116,182,79,Heart Disease
+572,56,142,244,116,Hypertension
+573,47,132,163,92,Heart Disease
+574,46,130,214,90,Diabetes
+575,75,128,259,82,Diabetes
+576,49,157,229,102,Heart Disease
+577,46,128,203,93,Normal
+578,46,145,274,80,Hypertension
+579,73,138,174,86,Hypertension
+580,76,127,266,137,Hypertension
+581,66,111,174,116,Heart Disease
+582,30,110,228,94,Diabetes
+583,39,156,217,90,Hypertension
+584,78,114,161,81,Diabetes
+585,67,129,181,106,Hypertension
+586,61,120,277,111,Hypertension
+587,57,151,245,86,Heart Disease
+588,32,111,241,117,Normal
+589,77,112,180,97,Heart Disease
+590,68,132,227,110,Hypertension
+591,68,121,169,116,Hypertension
+592,29,129,209,87,Normal
+593,63,114,242,82,Diabetes
+594,28,146,192,82,Diabetes
+595,30,147,279,100,Hypertension
+596,69,139,209,71,Diabetes
+597,56,118,180,85,Hypertension
+598,76,143,154,78,Normal
+599,54,153,159,107,Normal
+600,71,144,238,123,Hypertension
+601,59,131,279,125,Normal
+602,79,153,275,114,Heart Disease
+603,64,133,160,103,Heart Disease
+604,76,126,205,78,Normal
+605,40,119,232,77,Hypertension
+606,37,139,248,76,Hypertension
+607,74,155,222,105,Normal
+608,66,132,264,87,Diabetes
+609,54,141,156,72,Heart Disease
+610,43,126,229,97,Diabetes
+611,41,159,246,139,Hypertension
+612,43,126,153,113,Hypertension
+613,52,123,153,90,Diabetes
+614,79,118,252,97,Normal
+615,50,149,189,123,Diabetes
+616,61,111,166,123,Diabetes
+617,50,154,250,134,Heart Disease
+618,77,134,252,90,Heart Disease
+619,47,148,273,82,Diabetes
+620,33,118,201,126,Diabetes
+621,36,131,201,118,Hypertension
+622,77,152,273,123,Heart Disease
+623,25,155,212,79,Heart Disease
+624,25,113,265,122,Hypertension
+625,71,135,211,113,Normal
+626,58,138,156,116,Heart Disease
+627,56,154,241,122,Heart Disease
+628,78,143,163,115,Normal
+629,72,132,235,82,Heart Disease
+630,49,146,279,106,Heart Disease
+631,64,120,211,93,Normal
+632,69,115,228,71,Normal
+633,77,127,207,83,Diabetes
+634,25,130,269,79,Hypertension
+635,40,151,214,104,Hypertension
+636,63,145,162,94,Normal
+637,29,150,231,72,Normal
+638,46,147,201,86,Heart Disease
+639,53,143,266,81,Diabetes
+640,79,126,175,123,Diabetes
+641,27,146,183,93,Normal
+642,36,134,201,98,Heart Disease
+643,50,147,261,112,Heart Disease
+644,40,121,231,94,Hypertension
+645,75,132,191,129,Hypertension
+646,61,151,170,134,Heart Disease
+647,46,131,191,97,Hypertension
+648,53,130,262,85,Normal
+649,38,136,254,116,Heart Disease
+650,52,140,166,127,Hypertension
+651,29,115,269,96,Diabetes
+652,71,136,278,122,Heart Disease
+653,73,149,279,111,Heart Disease
+654,54,143,209,128,Diabetes
+655,70,121,197,116,Normal
+656,76,154,178,103,Diabetes
+657,29,116,246,106,Heart Disease
+658,36,119,159,75,Normal
+659,40,154,207,76,Hypertension
+660,50,126,170,94,Hypertension
+661,50,135,177,102,Hypertension
+662,72,130,183,124,Heart Disease
+663,45,137,157,127,Diabetes
+664,63,155,228,76,Normal
+665,60,111,236,126,Hypertension
+666,57,152,237,81,Normal
+667,54,110,218,85,Heart Disease
+668,61,145,236,112,Hypertension
+669,47,135,250,76,Heart Disease
+670,34,138,157,120,Diabetes
+671,78,130,226,101,Heart Disease
+672,29,120,236,77,Heart Disease
+673,60,149,192,114,Diabetes
+674,58,120,278,128,Normal
+675,76,145,258,73,Diabetes
+676,55,158,166,136,Diabetes
+677,34,148,170,98,Heart Disease
+678,43,149,207,98,Normal
+679,56,144,259,97,Hypertension
+680,25,143,177,113,Diabetes
+681,29,156,200,73,Normal
+682,69,133,154,78,Diabetes
+683,28,131,154,74,Diabetes
+684,40,114,243,125,Diabetes
+685,48,142,245,119,Diabetes
+686,40,145,157,84,Heart Disease
+687,79,156,213,101,Normal
+688,26,129,187,97,Normal
+689,73,128,260,91,Normal
+690,52,144,261,86,Diabetes
+691,56,152,230,128,Heart Disease
+692,51,126,253,126,Diabetes
+693,44,154,222,95,Diabetes
+694,48,152,198,94,Normal
+695,36,143,185,79,Diabetes
+696,74,118,275,114,Hypertension
+697,59,135,217,80,Diabetes
+698,57,111,227,122,Hypertension
+699,57,118,254,137,Diabetes
+700,75,118,271,97,Heart Disease
+701,67,149,268,134,Heart Disease
+702,61,126,263,118,Normal
+703,36,110,159,116,Diabetes
+704,27,134,240,121,Hypertension
+705,25,152,151,123,Hypertension
+706,57,149,267,129,Diabetes
+707,64,151,162,126,Hypertension
+708,34,134,244,116,Heart Disease
+709,67,148,181,100,Hypertension
+710,68,144,181,115,Normal
+711,53,112,273,95,Heart Disease
+712,37,159,160,74,Heart Disease
+713,36,146,159,121,Heart Disease
+714,55,153,164,123,Diabetes
+715,70,153,166,102,Diabetes
+716,26,139,208,119,Heart Disease
+717,75,147,227,107,Diabetes
+718,74,143,273,96,Hypertension
+719,59,121,263,84,Diabetes
+720,47,128,171,130,Diabetes
+721,41,146,181,90,Heart Disease
+722,50,153,262,115,Normal
+723,32,158,269,138,Normal
+724,53,126,271,75,Normal
+725,50,119,181,107,Hypertension
+726,34,158,268,131,Diabetes
+727,50,156,188,131,Normal
+728,58,121,161,115,Heart Disease
+729,75,125,167,82,Normal
+730,65,133,275,72,Normal
+731,31,128,195,75,Diabetes
+732,28,117,253,77,Diabetes
+733,77,140,235,113,Diabetes
+734,74,130,238,102,Hypertension
+735,69,126,171,119,Hypertension
+736,35,132,241,80,Normal
+737,53,146,178,97,Diabetes
+738,60,125,162,139,Normal
+739,49,115,151,110,Heart Disease
+740,45,117,178,85,Heart Disease
+741,60,134,176,137,Diabetes
+742,34,127,199,117,Diabetes
+743,61,134,244,125,Heart Disease
+744,33,121,237,133,Diabetes
+745,48,124,193,128,Hypertension
+746,59,135,171,131,Hypertension
+747,73,150,246,80,Diabetes
+748,59,154,152,87,Heart Disease
+749,72,135,267,88,Normal
+750,60,156,168,124,Diabetes
+751,42,141,172,95,Diabetes
+752,73,119,179,75,Normal
+753,63,125,188,73,Diabetes
+754,56,116,257,98,Normal
+755,48,126,260,128,Heart Disease
+756,47,132,174,86,Hypertension
+757,56,135,277,112,Heart Disease
+758,61,130,260,135,Hypertension
+759,36,131,255,103,Normal
+760,73,116,221,77,Hypertension
+761,79,123,278,82,Heart Disease
+762,37,124,257,77,Hypertension
+763,47,116,154,134,Normal
+764,49,118,152,112,Hypertension
+765,59,157,253,108,Diabetes
+766,65,117,213,128,Heart Disease
+767,54,159,255,113,Diabetes
+768,41,132,247,78,Normal
+769,73,138,159,106,Hypertension
+770,44,127,277,105,Diabetes
+771,72,140,195,97,Diabetes
+772,49,139,215,111,Hypertension
+773,46,148,261,112,Hypertension
+774,37,144,162,111,Heart Disease
+775,43,127,235,135,Diabetes
+776,73,151,239,124,Diabetes
+777,60,148,207,117,Normal
+778,36,126,203,91,Heart Disease
+779,65,123,161,96,Normal
+780,43,140,163,136,Diabetes
+781,36,133,270,82,Normal
+782,33,144,270,114,Diabetes
+783,31,153,169,79,Diabetes
+784,52,154,224,78,Normal
+785,38,143,219,123,Normal
+786,55,112,205,96,Hypertension
+787,76,146,250,103,Hypertension
+788,43,152,260,70,Hypertension
+789,71,149,274,101,Diabetes
+790,40,135,169,136,Normal
+791,77,132,173,89,Heart Disease
+792,29,153,186,104,Diabetes
+793,59,148,203,86,Heart Disease
+794,36,124,252,87,Normal
+795,49,158,187,114,Diabetes
+796,76,113,153,122,Heart Disease
+797,45,138,206,137,Heart Disease
+798,60,131,169,134,Hypertension
+799,77,134,166,70,Hypertension
+800,47,122,268,127,Hypertension
+801,40,127,220,95,Diabetes
+802,63,142,153,89,Normal
+803,69,125,163,79,Normal
+804,77,154,152,128,Hypertension
+805,66,151,229,110,Hypertension
+806,63,153,204,74,Hypertension
+807,38,111,269,134,Heart Disease
+808,55,144,173,86,Hypertension
+809,29,151,231,91,Heart Disease
+810,59,143,209,110,Normal
+811,47,139,198,137,Diabetes
+812,53,122,212,138,Diabetes
+813,67,122,259,80,Diabetes
+814,35,127,258,125,Diabetes
+815,42,141,225,120,Heart Disease
+816,71,141,179,90,Heart Disease
+817,36,144,207,95,Hypertension
+818,33,148,266,88,Heart Disease
+819,34,155,249,129,Hypertension
+820,68,138,168,116,Hypertension
+821,41,158,243,95,Diabetes
+822,62,138,262,109,Heart Disease
+823,31,153,212,74,Heart Disease
+824,70,125,265,90,Hypertension
+825,37,153,262,73,Hypertension
+826,64,156,196,92,Normal
+827,66,119,206,84,Normal
+828,33,139,267,77,Hypertension
+829,74,134,194,110,Normal
+830,51,148,153,88,Normal
+831,26,129,196,115,Hypertension
+832,29,114,196,97,Hypertension
+833,53,110,227,137,Heart Disease
+834,61,139,273,84,Hypertension
+835,62,158,224,106,Hypertension
+836,43,112,252,70,Diabetes
+837,32,154,239,136,Heart Disease
+838,72,123,218,93,Heart Disease
+839,69,139,210,96,Heart Disease
+840,25,159,199,109,Diabetes
+841,46,113,152,132,Hypertension
+842,76,127,256,130,Heart Disease
+843,41,146,262,105,Heart Disease
+844,31,134,243,93,Normal
+845,49,157,267,93,Heart Disease
+846,69,110,230,73,Hypertension
+847,28,155,258,136,Hypertension
+848,60,124,200,103,Normal
+849,30,118,184,126,Heart Disease
+850,55,124,195,118,Heart Disease
+851,43,158,218,122,Heart Disease
+852,68,133,242,92,Diabetes
+853,78,113,213,138,Heart Disease
+854,63,121,198,122,Hypertension
+855,51,146,223,131,Hypertension
+856,34,146,154,110,Diabetes
+857,50,152,249,126,Diabetes
+858,43,115,219,129,Heart Disease
+859,63,148,239,123,Normal
+860,27,155,153,139,Diabetes
+861,69,133,275,126,Diabetes
+862,37,120,188,79,Heart Disease
+863,74,122,278,109,Heart Disease
+864,52,143,173,76,Diabetes
+865,44,134,206,107,Normal
+866,52,116,249,130,Diabetes
+867,32,113,219,72,Heart Disease
+868,65,117,190,120,Heart Disease
+869,63,129,209,116,Diabetes
+870,25,138,257,137,Normal
+871,27,154,206,107,Diabetes
+872,37,155,180,105,Diabetes
+873,52,119,233,110,Heart Disease
+874,73,152,185,138,Normal
+875,49,143,257,82,Hypertension
+876,57,135,255,127,Normal
+877,62,150,235,119,Diabetes
+878,77,158,163,99,Diabetes
+879,30,112,269,131,Diabetes
+880,68,115,229,94,Normal
+881,69,114,255,96,Heart Disease
+882,56,114,219,120,Diabetes
+883,69,156,193,126,Diabetes
+884,71,132,222,116,Normal
+885,45,158,194,108,Hypertension
+886,40,118,256,85,Hypertension
+887,78,144,233,91,Heart Disease
+888,45,129,231,123,Heart Disease
+889,35,158,256,90,Diabetes
+890,61,151,170,85,Normal
+891,60,144,156,128,Diabetes
+892,59,159,219,100,Heart Disease
+893,43,127,276,111,Normal
+894,44,126,269,101,Normal
+895,42,133,277,128,Heart Disease
+896,71,112,206,103,Hypertension
+897,65,141,207,78,Hypertension
+898,73,144,170,80,Normal
+899,38,147,231,79,Diabetes
+900,39,122,218,86,Hypertension
+901,55,156,236,137,Diabetes
+902,25,134,198,117,Hypertension
+903,77,118,264,121,Hypertension
+904,78,113,238,94,Diabetes
+905,78,123,234,90,Heart Disease
+906,27,146,277,134,Hypertension
+907,40,143,266,132,Hypertension
+908,47,120,276,120,Diabetes
+909,35,150,220,105,Heart Disease
+910,36,112,235,135,Hypertension
+911,34,137,182,84,Hypertension
+912,56,138,230,108,Heart Disease
+913,40,118,210,139,Hypertension
+914,32,112,210,70,Heart Disease
+915,62,134,247,92,Heart Disease
+916,36,143,177,108,Diabetes
+917,48,121,192,126,Normal
+918,52,151,235,103,Heart Disease
+919,77,118,166,110,Diabetes
+920,32,124,247,82,Normal
+921,52,149,247,139,Hypertension
+922,60,134,214,75,Normal
+923,50,114,223,121,Heart Disease
+924,32,120,234,72,Heart Disease
+925,74,143,154,132,Heart Disease
+926,52,133,151,118,Heart Disease
+927,52,124,171,116,Heart Disease
+928,61,147,261,124,Diabetes
+929,65,117,206,133,Heart Disease
+930,60,114,215,134,Diabetes
+931,51,157,223,136,Hypertension
+932,78,135,247,84,Heart Disease
+933,41,127,261,101,Heart Disease
+934,33,115,274,137,Normal
+935,57,146,235,87,Hypertension
+936,77,157,225,112,Heart Disease
+937,44,122,237,104,Heart Disease
+938,37,137,187,127,Hypertension
+939,52,114,208,102,Diabetes
+940,72,122,248,83,Heart Disease
+941,53,126,212,103,Normal
+942,37,159,198,130,Heart Disease
+943,70,149,181,73,Normal
+944,59,154,170,128,Normal
+945,30,141,169,98,Heart Disease
+946,42,138,276,75,Heart Disease
+947,75,112,217,118,Normal
+948,29,149,259,109,Hypertension
+949,71,143,265,134,Hypertension
+950,49,149,269,138,Heart Disease
+951,26,136,228,96,Diabetes
+952,34,122,265,75,Hypertension
+953,54,154,241,82,Heart Disease
+954,74,142,163,133,Hypertension
+955,69,115,274,131,Diabetes
+956,29,133,207,88,Heart Disease
+957,79,128,177,112,Diabetes
+958,57,125,175,89,Heart Disease
+959,78,149,262,137,Diabetes
+960,25,137,215,113,Hypertension
+961,42,142,193,92,Hypertension
+962,56,157,246,71,Diabetes
+963,71,150,191,91,Diabetes
+964,73,122,155,126,Diabetes
+965,35,152,172,76,Heart Disease
+966,45,154,238,125,Hypertension
+967,50,134,272,136,Heart Disease
+968,49,151,200,85,Hypertension
+969,46,145,160,120,Normal
+970,51,136,161,81,Heart Disease
+971,73,147,223,122,Hypertension
+972,37,116,157,74,Hypertension
+973,57,114,190,96,Heart Disease
+974,58,152,234,81,Heart Disease
+975,65,154,221,86,Hypertension
+976,59,140,204,75,Heart Disease
+977,25,132,196,74,Diabetes
+978,45,151,253,126,Heart Disease
+979,72,119,191,97,Heart Disease
+980,79,141,209,138,Heart Disease
+981,30,152,161,128,Hypertension
+982,52,139,279,102,Diabetes
+983,41,148,156,131,Normal
+984,29,140,229,119,Normal
+985,55,127,258,88,Diabetes
+986,29,145,152,138,Diabetes
+987,62,111,176,135,Diabetes
+988,27,123,263,116,Hypertension
+989,77,122,256,108,Normal
+990,47,138,189,137,Diabetes
+991,61,121,278,102,Hypertension
+992,77,148,157,82,Normal
+993,61,111,250,123,Heart Disease
+994,34,141,273,76,Hypertension
+995,34,122,256,83,Normal
+996,43,155,250,88,Hypertension
+997,41,136,153,123,Normal
+998,45,158,259,89,Normal
+999,38,150,168,98,Heart Disease
+1000,33,126,181,93,Hypertension
+1001,70,149,161,132,Diabetes
+1002,25,140,195,126,Heart Disease
+1003,75,143,268,77,Heart Disease
+1004,69,133,165,131,Normal
+1005,37,154,278,98,Diabetes
+1006,28,144,212,86,Hypertension
+1007,25,157,258,135,Diabetes
+1008,73,115,268,75,Diabetes
+1009,64,128,170,127,Diabetes
+1010,56,139,162,138,Diabetes
+1011,58,116,153,97,Diabetes
+1012,52,119,251,131,Normal
+1013,55,150,208,110,Normal
+1014,32,141,277,138,Heart Disease
+1015,63,143,176,110,Normal
+1016,50,137,218,118,Heart Disease
+1017,58,124,174,118,Heart Disease
+1018,78,139,246,72,Hypertension
+1019,78,146,174,79,Diabetes
+1020,27,138,275,104,Normal
+1021,74,131,158,71,Hypertension
+1022,36,113,265,93,Normal
+1023,25,129,209,107,Heart Disease
+1024,78,141,270,91,Normal
+1025,68,145,257,95,Diabetes
+1026,29,159,257,112,Heart Disease
+1027,54,113,225,124,Heart Disease
+1028,54,136,179,108,Hypertension
+1029,41,126,170,98,Diabetes
+1030,72,121,183,89,Heart Disease
+1031,71,131,190,110,Diabetes
+1032,47,126,200,123,Normal
+1033,39,119,231,89,Diabetes
+1034,61,110,207,88,Heart Disease
+1035,45,131,224,135,Hypertension
+1036,38,135,172,99,Heart Disease
+1037,26,127,277,122,Diabetes
+1038,35,159,166,103,Diabetes
+1039,75,123,218,91,Heart Disease
+1040,63,156,257,136,Diabetes
+1041,62,138,243,75,Normal
+1042,58,121,164,96,Heart Disease
+1043,62,145,240,79,Hypertension
+1044,74,144,182,117,Heart Disease
+1045,58,121,274,139,Normal
+1046,42,116,165,128,Normal
+1047,54,138,215,128,Normal
+1048,39,120,196,71,Normal
+1049,51,142,273,98,Normal
+1050,75,115,150,137,Hypertension
+1051,58,156,236,134,Diabetes
+1052,76,124,277,95,Normal
+1053,62,141,216,79,Normal
+1054,57,120,153,122,Heart Disease
+1055,48,132,196,128,Hypertension
+1056,39,135,187,91,Hypertension
+1057,54,143,170,120,Diabetes
+1058,79,155,206,117,Hypertension
+1059,66,143,266,90,Heart Disease
+1060,75,138,195,91,Heart Disease
+1061,41,113,188,99,Diabetes
+1062,29,126,248,94,Heart Disease
+1063,53,144,226,97,Normal
+1064,28,122,264,134,Normal
+1065,34,150,240,114,Heart Disease
+1066,41,148,247,137,Diabetes
+1067,34,124,269,76,Hypertension
+1068,41,138,195,118,Diabetes
+1069,44,138,187,78,Hypertension
+1070,48,120,249,105,Heart Disease
+1071,29,141,221,70,Heart Disease
+1072,58,111,184,79,Normal
+1073,30,156,179,105,Hypertension
+1074,77,123,227,115,Diabetes
+1075,26,129,233,101,Heart Disease
+1076,37,131,262,101,Diabetes
+1077,67,120,174,75,Normal
+1078,67,136,237,117,Hypertension
+1079,72,112,163,107,Hypertension
+1080,35,126,251,86,Heart Disease
+1081,75,153,232,96,Hypertension
+1082,71,137,259,123,Heart Disease
+1083,47,138,168,119,Normal
+1084,79,130,177,104,Hypertension
+1085,40,156,220,94,Heart Disease
+1086,55,125,212,97,Diabetes
+1087,35,146,222,84,Heart Disease
+1088,78,129,273,73,Hypertension
+1089,40,115,268,96,Normal
+1090,32,128,270,95,Hypertension
+1091,28,114,168,88,Hypertension
+1092,64,112,269,86,Heart Disease
+1093,28,110,210,112,Diabetes
+1094,49,147,179,110,Hypertension
+1095,27,124,158,111,Diabetes
+1096,56,143,213,119,Heart Disease
+1097,27,144,269,109,Diabetes
+1098,51,158,201,108,Heart Disease
+1099,53,134,238,92,Normal
+1100,56,133,202,121,Diabetes

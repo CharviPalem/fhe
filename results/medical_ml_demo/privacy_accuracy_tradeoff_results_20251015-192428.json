@@ -1,0 +1,24 @@
+[
+    {
+        "operation": "MEAN",
+        "tier": "MEDIUM",
+        "apply_dp": false,
+        "epsilon_used": 0.0,
+        "true_result": null,
+        "encrypted_result": 63.1,
+        "absolute_error": 0.0,
+        "relative_error_percent": 0.0,
+        "computation_time": 0.1422278881072998
+    },
+    {
+        "operation": "MEAN",
+        "tier": "HIGH",
+        "apply_dp": false,
+        "epsilon_used": 0.5,
+        "true_result": null,
+        "encrypted_result": 57.8,
+        "absolute_error": 5.300000000000004,
+        "relative_error_percent": 8.399366085578453,
+        "computation_time": 0.4387378692626953
+    }
+]

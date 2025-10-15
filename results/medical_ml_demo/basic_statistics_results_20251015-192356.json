@@ -1,0 +1,35 @@
+[
+    {
+        "operation": "SUM",
+        "tier": "MEDIUM",
+        "apply_dp": false,
+        "epsilon_used": 1.0,
+        "true_result": null,
+        "encrypted_result": 633.5,
+        "absolute_error": 2.5,
+        "relative_error_percent": 0.39619651347068147,
+        "computation_time": 0.20148992538452148
+    },
+    {
+        "operation": "MEAN",
+        "tier": "MEDIUM",
+        "apply_dp": false,
+        "epsilon_used": 1.0,
+        "true_result": null,
+        "encrypted_result": 63.7,
+        "absolute_error": 0.6000000000000014,
+        "relative_error_percent": 0.9508716323296378,
+        "computation_time": 0.19936490058898926
+    },
+    {
+        "operation": "VARIANCE",
+        "tier": "MEDIUM",
+        "apply_dp": false,
+        "epsilon_used": 1.0,
+        "true_result": null,
+        "encrypted_result": 296.6,
+        "absolute_error": 0.08999999999997499,
+        "relative_error_percent": 0.030334692776964167,
+        "computation_time": 0.20337462425231934
+    }
+]

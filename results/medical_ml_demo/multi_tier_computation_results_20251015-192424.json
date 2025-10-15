@@ -1,0 +1,46 @@
+[
+    {
+        "operation": "SUM",
+        "tier": "CRITICAL",
+        "apply_dp": false,
+        "epsilon_used": 0.0,
+        "true_result": null,
+        "encrypted_result": 527.0,
+        "absolute_error": 0.0,
+        "relative_error_percent": 0.0,
+        "computation_time": 0.5767097473144531
+    },
+    {
+        "operation": "SUM",
+        "tier": "HIGH",
+        "apply_dp": false,
+        "epsilon_used": 0.0,
+        "true_result": null,
+        "encrypted_result": 527.0,
+        "absolute_error": 0.0,
+        "relative_error_percent": 0.0,
+        "computation_time": 0.2692432403564453
+    },
+    {
+        "operation": "SUM",
+        "tier": "MEDIUM",
+        "apply_dp": false,
+        "epsilon_used": 0.0,
+        "true_result": null,
+        "encrypted_result": 527.0,
+        "absolute_error": 0.0,
+        "relative_error_percent": 0.0,
+        "computation_time": 0.1618788242340088
+    },
+    {
+        "operation": "SUM",
+        "tier": "LOW",
+        "apply_dp": false,
+        "epsilon_used": 0.0,
+        "true_result": null,
+        "encrypted_result": 527.0,
+        "absolute_error": 0.0,
+        "relative_error_percent": 0.0,
+        "computation_time": 0.06341242790222168
+    }
+]

@@ -1,0 +1,222 @@
+[
+    {
+        "operation": "MEAN",
+        "tier": "MEDIUM",
+        "apply_dp": false,
+        "epsilon_used": 0.0,
+        "true_result": null,
+        "encrypted_result": 62.75,
+        "absolute_error": 0.0,
+        "relative_error_percent": 0.0,
+        "computation_time": 0.18787240982055664
+    },
+    {
+        "operation": "VARIANCE",
+        "tier": "MEDIUM",
+        "apply_dp": false,
+        "epsilon_used": 0.0,
+        "true_result": null,
+        "encrypted_result": 251.95833333333334,
+        "absolute_error": 0.0625,
+        "relative_error_percent": 0.024799537075307927,
+        "computation_time": 0.1560373306274414
+    },
+    {
+        "operation": "MEAN",
+        "tier": "MEDIUM",
+        "apply_dp": false,
+        "epsilon_used": 0.0,
+        "true_result": null,
+        "encrypted_result": 130.0,
+        "absolute_error": 0.0,
+        "relative_error_percent": 0.0,
+        "computation_time": 0.14456629753112793
+    },
+    {
+        "operation": "VARIANCE",
+        "tier": "MEDIUM",
+        "apply_dp": false,
+        "epsilon_used": 0.0,
+        "true_result": null,
+        "encrypted_result": 168.16666666666666,
+        "absolute_error": 0.0,
+        "relative_error_percent": 0.0,
+        "computation_time": 0.14829277992248535
+    },
+    {
+        "operation": "MEAN",
+        "tier": "MEDIUM",
+        "apply_dp": false,
+        "epsilon_used": 0.0,
+        "true_result": null,
+        "encrypted_result": 209.16666666666666,
+        "absolute_error": 0.0,
+        "relative_error_percent": 0.0,
+        "computation_time": 0.15686988830566406
+    },
+    {
+        "operation": "VARIANCE",
+        "tier": "MEDIUM",
+        "apply_dp": false,
+        "epsilon_used": 0.0,
+        "true_result": null,
+        "encrypted_result": 121.66666666666667,
+        "absolute_error": 1638.472222222222,
+        "relative_error_percent": 93.0876666929693,
+        "computation_time": 0.18802499771118164
+    },
+    {
+        "operation": "MEAN",
+        "tier": "MEDIUM",
+        "apply_dp": false,
+        "epsilon_used": 0.0,
+        "true_result": null,
+        "encrypted_result": 110.58333333333333,
+        "absolute_error": 0.0,
+        "relative_error_percent": 0.0,
+        "computation_time": 0.1707136631011963
+    },
+    {
+        "operation": "VARIANCE",
+        "tier": "MEDIUM",
+        "apply_dp": false,
+        "epsilon_used": 0.0,
+        "true_result": null,
+        "encrypted_result": -272.77500000000003,
+        "absolute_error": 546.1847222222223,
+        "relative_error_percent": 199.76784943232323,
+        "computation_time": 0.18759751319885254
+    },
+    {
+        "operation": "WEIGHTED_SUM",
+        "tier": "HIGH",
+        "apply_dp": false,
+        "epsilon_used": 0.5,
+        "true_result": null,
+        "encrypted_result": 128.22,
+        "absolute_error": 30.930000000000007,
+        "relative_error_percent": 19.434495758718192,
+        "computation_time": 0.7678625583648682
+    },
+    {
+        "operation": "WEIGHTED_SUM",
+        "tier": "HIGH",
+        "apply_dp": false,
+        "epsilon_used": 0.5,
+        "true_result": null,
+        "encrypted_result": 104.19,
+        "absolute_error": 25.310000000000002,
+        "relative_error_percent": 19.544401544401545,
+        "computation_time": 0.739727258682251
+    },
+    {
+        "operation": "WEIGHTED_SUM",
+        "tier": "HIGH",
+        "apply_dp": false,
+        "epsilon_used": 0.5,
+        "true_result": null,
+        "encrypted_result": 86.33,
+        "absolute_error": 22.519999999999996,
+        "relative_error_percent": 20.689021589343128,
+        "computation_time": 0.6935784816741943
+    },
+    {
+        "operation": "WEIGHTED_SUM",
+        "tier": "HIGH",
+        "apply_dp": false,
+        "epsilon_used": 0.5,
+        "true_result": null,
+        "encrypted_result": 116.32,
+        "absolute_error": 28.28,
+        "relative_error_percent": 19.55739972337483,
+        "computation_time": 0.7698571681976318
+    },
+    {
+        "operation": "WEIGHTED_SUM",
+        "tier": "HIGH",
+        "apply_dp": false,
+        "epsilon_used": 0.5,
+        "true_result": null,
+        "encrypted_result": 92.17,
+        "absolute_error": 23.47999999999999,
+        "relative_error_percent": 20.302637267617804,
+        "computation_time": 0.9057741165161133
+    },
+    {
+        "operation": "WEIGHTED_SUM",
+        "tier": "HIGH",
+        "apply_dp": false,
+        "epsilon_used": 0.5,
+        "true_result": null,
+        "encrypted_result": 91.79,
+        "absolute_error": 22.159999999999982,
+        "relative_error_percent": 19.44712593242649,
+        "computation_time": 0.7416689395904541
+    },
+    {
+        "operation": "WEIGHTED_SUM",
+        "tier": "HIGH",
+        "apply_dp": false,
+        "epsilon_used": 0.5,
+        "true_result": null,
+        "encrypted_result": 107.05,
+        "absolute_error": 26.700000000000003,
+        "relative_error_percent": 19.96261682242991,
+        "computation_time": 0.6962566375732422
+    },
+    {
+        "operation": "WEIGHTED_SUM",
+        "tier": "HIGH",
+        "apply_dp": false,
+        "epsilon_used": 0.5,
+        "true_result": null,
+        "encrypted_result": 110.9,
+        "absolute_error": 27.69999999999999,
+        "relative_error_percent": 19.985569985569978,
+        "computation_time": 0.5658068656921387
+    },
+    {
+        "operation": "WEIGHTED_SUM",
+        "tier": "HIGH",
+        "apply_dp": false,
+        "epsilon_used": 0.5,
+        "true_result": null,
+        "encrypted_result": 100.25,
+        "absolute_error": 24.64999999999999,
+        "relative_error_percent": 19.735788630904718,
+        "computation_time": 0.7486584186553955
+    },
+    {
+        "operation": "WEIGHTED_SUM",
+        "tier": "HIGH",
+        "apply_dp": false,
+        "epsilon_used": 0.5,
+        "true_result": null,
+        "encrypted_result": 96.23,
+        "absolute_error": 23.97,
+        "relative_error_percent": 19.94176372712146,
+        "computation_time": 0.6639404296875
+    },
+    {
+        "operation": "WEIGHTED_SUM",
+        "tier": "HIGH",
+        "apply_dp": false,
+        "epsilon_used": 0.5,
+        "true_result": null,
+        "encrypted_result": 109.11,
+        "absolute_error": 26.89,
+        "relative_error_percent": 19.772058823529413,
+        "computation_time": 0.7605931758880615
+    },
+    {
+        "operation": "WEIGHTED_SUM",
+        "tier": "HIGH",
+        "apply_dp": false,
+        "epsilon_used": 0.5,
+        "true_result": null,
+        "encrypted_result": 108.5,
+        "absolute_error": 27.150000000000006,
+        "relative_error_percent": 20.01474382602286,
+        "computation_time": 0.7377259731292725
+    }
+]
